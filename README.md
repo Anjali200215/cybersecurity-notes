@@ -12,6 +12,7 @@
 - [ ] CIA Triad
 - [ ] Threat and Vulnerabilities
 - [ ] AAA Framework
+- [ ] Common Ports and Protocols
 
 ## 🎯 Goal
 SOC Analyst role by late 2026
