@@ -13,6 +13,7 @@
 - [ ] Threat and Vulnerabilities
 - [ ] AAA Framework
 - [ ] Common Ports and Protocols
+- [ ] Cryptographic basics
 
 ## 🎯 Goal
 SOC Analyst role by late 2026
