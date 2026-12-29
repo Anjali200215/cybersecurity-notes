@@ -14,6 +14,7 @@
 - [ ] AAA Framework
 - [ ] Common Ports and Protocols
 - [ ] Cryptographic basics
+- [ ] Linux Basics 
 
 ## 🎯 Goal
 SOC Analyst role by late 2026
